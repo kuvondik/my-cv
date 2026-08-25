@@ -5,6 +5,7 @@
     "build": "vite build"
   },
   "dependencies": {
+    "computer-modern": "^0.1.3",
     "diff-ymd-package": "^3.1.12",
     "moment": "^2.30.1"
   },

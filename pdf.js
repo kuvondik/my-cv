@@ -10,7 +10,7 @@ await page.emulateMedia({ media: "print" });
 
 await page.pdf({
   path: "my-cv.pdf",
-  format: "A4",
+  format: "letter",
   printBackground: true,
   displayHeaderFooter: true,
   headerTemplate: "<div></div>", // required even if empty
@@ -19,7 +19,7 @@ await page.pdf({
       color:lightgrey!important; 
       font-style:italic; 
       font-size:12px;
-      font-family: Arial Nova, Arial, sans-serif;
+      font-family: 'CMU Serif', 'Latin Modern Roman', serif;
       padding: 0 60px 10px 0; 
       text-align:right;">
       Page <span class="pageNumber"></span> of <span class="totalPages"></span>

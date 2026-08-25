@@ -1,9 +1,10 @@
 @import "tailwindcss";
+@import "computer-modern/index.css";
 
 @layer base{
     *{
         box-sizing: border-box;
-        font-family: Arial Nova, Arial, sans-serif;
+        font-family: 'CMU Serif', 'Latin Modern Roman', serif;
         color: var(--color-gray-800);
     }
 }
