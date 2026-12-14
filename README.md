@@ -2,8 +2,6 @@
 
 A simple and customizable **CV template built with HTML and CSS**, designed for easy editing and PDF generation.
 
-![cv-template](assets/img/cv-template.png
-
 ---
 
 ## Getting Started
